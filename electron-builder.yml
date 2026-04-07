@@ -1,0 +1,27 @@
+# 与 package.json 的 scripts.build 分离，避免与 npm build 脚本重名冲突
+appId: com.netredio.app
+productName: NetRadio
+copyright: Copyright © NetRadio
+
+directories:
+  output: release
+  buildResources: build
+
+files:
+  - dist/**/*
+  - electron/**/*
+  - package.json
+
+win:
+  # 避免在未开启「开发者模式」时拉取 winCodeSign 解压失败（符号链接权限）
+  signAndEditExecutable: false
+  target:
+    - target: nsis
+      arch:
+        - x64
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  perMachine: false
+  deleteAppDataOnUninstall: false

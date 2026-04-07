@@ -1,0 +1,59 @@
+:root {
+  color-scheme: dark;
+  --bg-root: #0a0b0d;
+  --bg-panel: #12141a;
+  --bg-card: #1a1d26;
+  --bg-card-hover: #22262f;
+  --border: rgba(255, 255, 255, 0.06);
+  --text: #f0f2f5;
+  --text-muted: #8b919d;
+  --accent: #3d8bfd;
+  --accent-dim: rgba(61, 139, 253, 0.15);
+  --live: #ff4d4f;
+  --html-bg: #050608;
+  --body-grad: radial-gradient(ellipse 120% 80% at 50% 0%, #141820 0%, #050608 55%);
+  --canvas-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.06),
+    0 24px 48px rgba(0, 0, 0, 0.55);
+  --surface-hover: rgba(255, 255, 255, 0.04);
+  --surface-muted: rgba(255, 255, 255, 0.06);
+  --card-active-border: rgba(61, 139, 253, 0.35);
+  --vol-track: rgba(255, 255, 255, 0.12);
+  --toggle-shadow: 2px 0 10px rgba(0, 0, 0, 0.25);
+  --toggle-shadow-collapsed: 0 2px 12px rgba(0, 0, 0, 0.3);
+  --brand-end: #7c5cff;
+  --app-w: 1048px;
+  --app-h: 668px;
+  --sidebar-w: 164px;
+  --player-h: 60px;
+  --main-pad-x: 10px;
+  --player-pad-right: calc(var(--main-pad-x) + 12px);
+  --font: 'Segoe UI', system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-size: 13px;
+}
+
+html.theme-light {
+  color-scheme: light;
+  --bg-root: #eef1f7;
+  --bg-panel: #ffffff;
+  --bg-card: #e8ecf4;
+  --bg-card-hover: #dde3ee;
+  --border: rgba(0, 0, 0, 0.1);
+  --text: #14161c;
+  --text-muted: #5c6470;
+  --accent: #2563eb;
+  --accent-dim: rgba(37, 99, 235, 0.14);
+  --live: #e11d48;
+  --html-bg: #cfd6e4;
+  --body-grad: radial-gradient(ellipse 120% 80% at 50% 0%, #eef2fb 0%, #cfd6e4 55%);
+  --canvas-shadow:
+    0 0 0 1px rgba(0, 0, 0, 0.08),
+    0 18px 40px rgba(0, 0, 0, 0.1);
+  --surface-hover: rgba(0, 0, 0, 0.05);
+  --surface-muted: rgba(0, 0, 0, 0.06);
+  --card-active-border: rgba(37, 99, 235, 0.45);
+  --vol-track: rgba(0, 0, 0, 0.14);
+  --toggle-shadow: 2px 0 8px rgba(0, 0, 0, 0.12);
+  --toggle-shadow-collapsed: 0 2px 10px rgba(0, 0, 0, 0.12);
+  --brand-end: #6366f1;
+}

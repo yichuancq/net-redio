@@ -1,0 +1,2424 @@
+{
+  "channels": [
+    {
+      "id": "groovesalad",
+      "title": "Groove Salad",
+      "description": "A nicely chilled plate of ambient/downtempo beats and grooves.",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "ambient|electronic",
+      "image": "https://api.somafm.com/img/groovesalad120.png",
+      "largeimage": "https://api.somafm.com/logos/256/groovesalad256.png",
+      "xlimage": "https://api.somafm.com/logos/512/groovesalad512.png",
+      "listeners": "1906",
+      "lastPlaying": "Dr. Toast - Light",
+      "updated": "1382565808",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/groovesalad256.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/groovesalad130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/groovesalad64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/groovesalad32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-groovesalad",
+      "name": "SomaFM · Groove Salad",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/groovesalad-256-mp3",
+      "bitrate": 256,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 1906
+    },
+    {
+      "id": "dronezone",
+      "title": "Drone Zone",
+      "description": "Served best chilled, safe with most medications. Atmospheric textures with minimal beats.",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "ambient",
+      "image": "https://api.somafm.com/img/dronezone120.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/dronezone256.png",
+      "xlimage": "https://api.somafm.com/logos/512/dronezone512.png",
+      "listeners": "938",
+      "lastPlaying": "Eguana - Cosmos Episode 24",
+      "updated": "1299186962",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/dronezone256.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/dronezone130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/dronezone64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/dronezone32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-dronezone",
+      "name": "SomaFM · Drone Zone",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/dronezone-256-mp3",
+      "bitrate": 256,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 938
+    },
+    {
+      "id": "indiepop",
+      "title": "Indie Pop Rocks!",
+      "description": "New and classic favorite indie pop tracks.",
+      "dj": "Elise",
+      "djmail": "elise@somafm.com",
+      "genre": "alternative|rock",
+      "image": "https://api.somafm.com/img/indychick.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/indiepop256.png",
+      "xlimage": "https://api.somafm.com/logos/512/indiepop512.png",
+      "listeners": "413",
+      "lastPlaying": "Imaginary Cities - Bells Of Cologne",
+      "updated": "1718076276",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/indiepop.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/indiepop130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/indiepop64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/indiepop32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-indiepop",
+      "name": "SomaFM · Indie Pop Rocks!",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/indiepop-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 413
+    },
+    {
+      "id": "deepspaceone",
+      "title": "Deep Space One",
+      "description": "Deep ambient electronic, experimental and space music. For inner and outer space exploration.",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "ambient",
+      "image": "https://api.somafm.com/img/deepspaceone120.gif",
+      "largeimage": "https://api.somafm.com/logos/256/deepspaceone256.png",
+      "xlimage": "https://api.somafm.com/logos/512/deepspaceone512.png",
+      "listeners": "399",
+      "lastPlaying": "Halftribe - Echoes Of Us",
+      "updated": "1657039822",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/deepspaceone.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/deepspaceone130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/deepspaceone64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/deepspaceone32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-deepspaceone",
+      "name": "SomaFM · Deep Space One",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/deepspaceone-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 399
+    },
+    {
+      "id": "spacestation",
+      "title": "Space Station Soma",
+      "description": "Tune in, turn on, space out. Spaced-out ambient and mid-tempo electronica.",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "electronic",
+      "image": "https://api.somafm.com/img/sss.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/spacestation256.png",
+      "xlimage": "https://api.somafm.com/logos/512/spacestation512.png",
+      "listeners": "365",
+      "lastPlaying": "Deep Space Network - Eleven Bars",
+      "updated": "1299205660",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/spacestation320.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/spacestation130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/spacestation64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/spacestation32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-spacestation",
+      "name": "SomaFM · Space Station Soma",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/spacestation-320-mp3",
+      "bitrate": 320,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 365
+    },
+    {
+      "id": "gsclassic",
+      "title": "Groove Salad Classic",
+      "description": "The classic (early 2000s) version of a nicely chilled plate of ambient/downtempo beats and grooves.",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "ambient|electronic",
+      "image": "https://api.somafm.com/img/gsclassic120.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/gsclassic256.jpg",
+      "xlimage": "https://api.somafm.com/logos/512/gsclassic512.jpg",
+      "listeners": "347",
+      "lastPlaying": "Groove Armada - Insde My Mind (Blue Skies)",
+      "updated": "1747344773",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/gsclassic.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/gsclassic130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/gsclassic64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/gsclassic32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-gsclassic",
+      "name": "SomaFM · Groove Salad Classic",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/gsclassic-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 347
+    },
+    {
+      "id": "lush",
+      "title": "Lush",
+      "description": "Sensuous and mellow female vocals, many with an electronic influence.",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "electronic",
+      "image": "https://api.somafm.com/img/lush120.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/lush256.png",
+      "xlimage": "https://api.somafm.com/logos/512/lush512.png",
+      "listeners": "298",
+      "lastPlaying": "Viktor Ravkov - Meditation",
+      "updated": "1439940390",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/lush.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/lush130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/lush64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/lush32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-lush",
+      "name": "SomaFM · Lush",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/lush-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 298
+    },
+    {
+      "id": "secretagent",
+      "title": "Secret Agent",
+      "description": "The soundtrack for your stylish, mysterious, dangerous life. For Spies and PIs too!",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "lounge",
+      "image": "https://api.somafm.com/img/secretagent120.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/secretagent256.png",
+      "xlimage": "https://api.somafm.com/logos/512/secretagent512.png",
+      "listeners": "280",
+      "lastPlaying": "Low Fidelity Jet Set Orchestra - The Original Sound",
+      "updated": "1299188268",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/secretagent.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/secretagent130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/secretagent64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/secretagent32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-secretagent",
+      "name": "SomaFM · Secret Agent",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/secretagent-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 280
+    },
+    {
+      "id": "u80s",
+      "title": "Underground 80s",
+      "description": "Early 80s UK Synthpop and a bit of New Wave.",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "alternative|electronic",
+      "image": "https://api.somafm.com/img/u80s-120.png",
+      "largeimage": "https://api.somafm.com/logos/256/u80s256.png",
+      "xlimage": "https://api.somafm.com/logos/512/u80s512.png",
+      "listeners": "273",
+      "lastPlaying": "King - Love & Pride",
+      "updated": "1418528736",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/u80s256.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/u80s130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/u80s64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/u80s32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-u80s",
+      "name": "SomaFM · Underground 80s",
+      "country": "英国",
+      "countrycode": "gb",
+      "url_resolved": "https://ice1.somafm.com/u80s-256-mp3",
+      "bitrate": 256,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 273
+    },
+    {
+      "id": "seventies",
+      "title": "Left Coast 70s",
+      "description": "Mellow album rock from the Seventies. Yacht not required.",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "70s|rock",
+      "image": "https://api.somafm.com/img/seventies120.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/seventies256.jpg",
+      "xlimage": "https://api.somafm.com/logos/512/seventies512.jpg",
+      "listeners": "266",
+      "lastPlaying": "Andrew Gold - Resting In Your Arms",
+      "updated": "1435992064",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/seventies320.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/seventies130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/seventies64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/seventies32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-seventies",
+      "name": "SomaFM · Left Coast 70s",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/seventies-320-mp3",
+      "bitrate": 320,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 266
+    },
+    {
+      "id": "synphaera",
+      "title": "Synphaera Radio",
+      "description": "Featuring the music from an independent record label focused on modern electronic ambient and space music.",
+      "dj": "Synphaera Records",
+      "djmail": "synphaera@somafm.com",
+      "genre": "ambient|electronic",
+      "image": "https://api.somafm.com/img/synphaera120.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/synphaera256.jpg",
+      "xlimage": "https://api.somafm.com/logos/512/synphaera512.jpg",
+      "listeners": "247",
+      "lastPlaying": "Lingua Lustra - Life2, Pt. 6",
+      "updated": "1691435184",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/synphaera256.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/synphaera130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/synphaera64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/synphaera32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-synphaera",
+      "name": "SomaFM · Synphaera Radio",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/synphaera-256-mp3",
+      "bitrate": 256,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 247
+    },
+    {
+      "id": "defcon",
+      "title": "DEF CON Radio",
+      "description": "Music for Hacking. The DEF CON Year-Round Channel.",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "electronic|specials",
+      "image": "https://api.somafm.com/img/defcon120.png",
+      "largeimage": "https://api.somafm.com/logos/256/defcon256.png",
+      "xlimage": "https://api.somafm.com/logos/512/defcon512.png",
+      "listeners": "171",
+      "lastPlaying": "Manu Dia - BLADERUNNIN'",
+      "updated": "1752532742",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/defcon256.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/defcon130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/defcon64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/defcon32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-defcon",
+      "name": "SomaFM · DEF CON Radio",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/defcon-256-mp3",
+      "bitrate": 256,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 171
+    },
+    {
+      "id": "folkfwd",
+      "title": "Folk Forward",
+      "description": "Indie Folk, Alt-folk and the occasional folk classics.",
+      "dj": "Elise",
+      "djmail": "elise@somafm.com",
+      "genre": "folk|alternative",
+      "image": "https://api.somafm.com/img/folkfwd120.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/folkfwd256.png",
+      "xlimage": "https://api.somafm.com/logos/512/folkfwd512.png",
+      "listeners": "164",
+      "lastPlaying": "Cleopatra Degher - Nothing To Worry About Now",
+      "updated": "1359700713",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/folkfwd.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/folkfwd130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/folkfwd64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/folkfwd32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-folkfwd",
+      "name": "SomaFM · Folk Forward",
+      "country": "爱尔兰",
+      "countrycode": "ie",
+      "url_resolved": "https://ice1.somafm.com/folkfwd-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 164
+    },
+    {
+      "id": "beatblender",
+      "title": "Beat Blender",
+      "description": "A late night blend of deep-house and downtempo chill.",
+      "dj": "DJ Shawn",
+      "djmail": "shawn@somafm.com",
+      "genre": "electronic",
+      "image": "https://api.somafm.com/img/blender120.png",
+      "largeimage": "https://api.somafm.com/logos/256/beatblender256.png",
+      "xlimage": "https://api.somafm.com/logos/512/beatblender512.png",
+      "listeners": "155",
+      "lastPlaying": "Rocker's Hifi - Going Under",
+      "updated": "1718076422",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/beatblender.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/beatblender130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/beatblender64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/beatblender32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-beatblender",
+      "name": "SomaFM · Beat Blender",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/beatblender-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 155
+    },
+    {
+      "id": "bootliquor",
+      "title": "Boot Liquor",
+      "description": "Americana Roots music for Cowhands, Cowpokes and Cowtippers",
+      "dj": "Roy",
+      "djmail": "roy@bootliquor.com",
+      "genre": "americana",
+      "image": "https://api.somafm.com/img/bootliquor120.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/bootliquor256.png",
+      "xlimage": "https://api.somafm.com/logos/512/bootliquor512.png",
+      "listeners": "130",
+      "lastPlaying": "Tyler Childers - If Whiskey Could Talk",
+      "updated": "1299122827",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/bootliquor320.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/bootliquor130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/bootliquor64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/bootliquor32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-bootliquor",
+      "name": "SomaFM · Boot Liquor",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/bootliquor-320-mp3",
+      "bitrate": 320,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 130
+    },
+    {
+      "id": "thistle",
+      "title": "ThistleRadio",
+      "description": "Exploring music from Celtic roots and branches",
+      "dj": "Fiona Ritchie",
+      "djmail": "fiona@somafm.com",
+      "genre": "celtic|world",
+      "image": "https://api.somafm.com/img/thistle120.png",
+      "largeimage": "https://api.somafm.com/logos/256/thistle256.jpg",
+      "xlimage": "https://api.somafm.com/logos/512/thistle512.jpg",
+      "listeners": "129",
+      "lastPlaying": "Ashley Davis - Rathlin Rant",
+      "updated": "1433009017",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/thistle.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/thistle130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/thistle64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/thistle32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-thistle",
+      "name": "SomaFM · ThistleRadio",
+      "country": "英国",
+      "countrycode": "gb",
+      "url_resolved": "https://ice1.somafm.com/thistle-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 129
+    },
+    {
+      "id": "bossa",
+      "title": "Bossa Beyond",
+      "description": "Silky-smooth, laid-back Brazilian-style rhythms of Bossa Nova, Samba and beyond",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "bossanova|world",
+      "image": "https://api.somafm.com/img/bossa120.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/bossa-256.jpg",
+      "xlimage": "https://api.somafm.com/logos/512/bossa-512.jpg",
+      "listeners": "111",
+      "lastPlaying": "Melvin van Peebles - Bad Character Bossa Nova",
+      "updated": "1695354228",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/bossa256.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/bossa130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/bossa64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/bossa32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-bossa",
+      "name": "SomaFM · Bossa Beyond",
+      "country": "巴西",
+      "countrycode": "br",
+      "url_resolved": "https://ice1.somafm.com/bossa-256-mp3",
+      "bitrate": 256,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 111
+    },
+    {
+      "id": "sonicuniverse",
+      "title": "Sonic Universe",
+      "description": "Transcending the world of jazz with eclectic, avant-garde takes on tradition.",
+      "dj": "Nitya",
+      "djmail": "nitya@somafm.com",
+      "genre": "jazz",
+      "image": "https://api.somafm.com/img/sonicuniverse120.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/sonicuniverse256.png",
+      "xlimage": "https://api.somafm.com/logos/512/sonicuniverse512.png",
+      "listeners": "106",
+      "lastPlaying": "Samuel Hallkvist - Heru Ra-Ha- Road",
+      "updated": "1299205522",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/sonicuniverse256.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/sonicuniverse130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/sonicuniverse64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/sonicuniverse32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-sonicuniverse",
+      "name": "SomaFM · Sonic Universe",
+      "country": "法国",
+      "countrycode": "fr",
+      "url_resolved": "https://ice1.somafm.com/sonicuniverse-256-mp3",
+      "bitrate": 256,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 106
+    },
+    {
+      "id": "poptron",
+      "title": "PopTron",
+      "description": "Electropop and indie dance rock with sparkle and pop.",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "alternative",
+      "image": "https://api.somafm.com/img/poptron120.png",
+      "largeimage": "https://api.somafm.com/logos/256/poptron256.png",
+      "xlimage": "https://api.somafm.com/logos/512/poptron512.png",
+      "listeners": "94",
+      "lastPlaying": "Purple Disco Machine - Loneliness",
+      "updated": "1317316730",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/poptron.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/poptron130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/poptron64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/poptron32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-poptron",
+      "name": "SomaFM · PopTron",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/poptron-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 94
+    },
+    {
+      "id": "reggae",
+      "title": "Heavyweight Reggae",
+      "description": "Reggae, Ska, Rocksteady classic and deep tracks.",
+      "dj": "Dion Watts Garcia",
+      "djmail": "dion@somafm.com",
+      "genre": "reggae",
+      "image": "https://api.somafm.com/img/reggae120.png",
+      "largeimage": "https://api.somafm.com/logos/256/reggae256.png",
+      "xlimage": "https://api.somafm.com/logos/512/reggae512.png",
+      "listeners": "93",
+      "lastPlaying": "Roland Al And The Soul Brothers - Miss Ska-Culation",
+      "updated": "1691435184",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/reggae256.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/reggae130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/reggae80.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/reggae32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-reggae",
+      "name": "SomaFM · Heavyweight Reggae",
+      "country": "牙买加",
+      "countrycode": "jm",
+      "url_resolved": "https://ice1.somafm.com/reggae-256-mp3",
+      "bitrate": 256,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 93
+    },
+    {
+      "id": "thetrip",
+      "title": "The Trip",
+      "description": "Progressive house / trance. Tip top tunes.",
+      "dj": "Milkman",
+      "djmail": "milkman@somafm.com",
+      "genre": "electronic",
+      "image": "https://api.somafm.com/img/thetrip120.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/thetrip256.jpg",
+      "xlimage": "https://api.somafm.com/logos/512/thetrip512.jpg",
+      "listeners": "91",
+      "lastPlaying": "Nelly Furtado - Say It Right (Real Kippy Babes Remix)",
+      "updated": "1447535353",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/thetrip.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/thetrip130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/thetrip64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/thetrip32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-thetrip",
+      "name": "SomaFM · The Trip",
+      "country": "荷兰",
+      "countrycode": "nl",
+      "url_resolved": "https://ice1.somafm.com/thetrip-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 91
+    },
+    {
+      "id": "darkzone",
+      "title": "The Dark Zone",
+      "description": "The darker side of deep ambient. Music for staring into the Abyss.",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "ambient",
+      "image": "https://api.somafm.com/img/darkzone-120.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/darkzone256.jpg",
+      "xlimage": "https://api.somafm.com/logos/512/darkzone512.jpg",
+      "listeners": "81",
+      "lastPlaying": "Bohdan Stupak - interlude",
+      "updated": "1674958826",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/darkzone256.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/darkzone130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/darkzone64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/darkzone32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-darkzone",
+      "name": "SomaFM · The Dark Zone",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/darkzone-256-mp3",
+      "bitrate": 256,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 81
+    },
+    {
+      "id": "suburbsofgoa",
+      "title": "Suburbs of Goa",
+      "description": "Desi-influenced Asian world beats and beyond.",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "world",
+      "image": "https://api.somafm.com/img/sog120.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/suburbsofgoa256.png",
+      "xlimage": "https://api.somafm.com/logos/512/suburbsofgoa512.png",
+      "listeners": "79",
+      "lastPlaying": "Deepak Ram - Kitu",
+      "updated": "1342303770",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/suburbsofgoa.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/suburbsofgoa130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/suburbsofgoa64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/suburbsofgoa32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-suburbsofgoa",
+      "name": "SomaFM · Suburbs of Goa",
+      "country": "印度",
+      "countrycode": "in",
+      "url_resolved": "https://ice1.somafm.com/suburbsofgoa-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 79
+    },
+    {
+      "id": "illstreet",
+      "title": "Illinois Street Lounge",
+      "description": "Classic bachelor pad, playful exotica and vintage music of tomorrow.",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "lounge",
+      "image": "https://api.somafm.com/img/illstreet.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/illstreet256.jpg",
+      "xlimage": "https://api.somafm.com/logos/512/illstreet512.png",
+      "listeners": "77",
+      "lastPlaying": "John Buzon Trio - Caravan",
+      "updated": "1747344746",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/illstreet.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/illstreet130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/illstreet64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/illstreet32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-illstreet",
+      "name": "SomaFM · Illinois Street Lounge",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/illstreet-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 77
+    },
+    {
+      "id": "7soul",
+      "title": "Seven Inch Soul",
+      "description": "Vintage soul tracks from the original 45 RPM vinyl.",
+      "dj": "Dion Watts Garcia",
+      "djmail": "dion@somafm.com",
+      "genre": "oldies",
+      "image": "https://api.somafm.com/img/7soul120.png",
+      "largeimage": "https://api.somafm.com/logos/256/7soul256.png",
+      "xlimage": "https://api.somafm.com/logos/512/7soul512.png",
+      "listeners": "72",
+      "lastPlaying": "Prince Conley - Juanita",
+      "updated": "1396144686",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/7soul.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/7soul130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/7soul64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/7soul32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-7soul",
+      "name": "SomaFM · Seven Inch Soul",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/7soul-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 72
+    },
+    {
+      "id": "fluid",
+      "title": "Fluid",
+      "description": "Drown in the electronic sound of instrumental hiphop, future soul and liquid trap.",
+      "dj": "kampf",
+      "djmail": "kampf@somafm.com",
+      "genre": "electronic|hiphop",
+      "image": "https://api.somafm.com/img/fluid120.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/fluid256.jpg",
+      "xlimage": "https://api.somafm.com/logos/512/fluid512.jpg",
+      "listeners": "64",
+      "lastPlaying": "Fybe:one - Harmonic Curve (Deft rmx)",
+      "updated": "1436822911",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/fluid.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/fluid130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/fluid64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/fluid32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-fluid",
+      "name": "SomaFM · Fluid",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/fluid-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 64
+    },
+    {
+      "id": "vaporwaves",
+      "title": "Vaporwaves",
+      "description": "All Vaporwave. All the time.",
+      "dj": "kampf",
+      "djmail": "kampf@somafm.com",
+      "genre": "electronic",
+      "image": "https://api.somafm.com/img/vaporwaves120.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/vaporwaves256.png",
+      "xlimage": "https://api.somafm.com/logos/512/vaporwaves512.png",
+      "listeners": "60",
+      "lastPlaying": "[Virtual] Paragon (tm) - 14 Day Trial",
+      "updated": "1674960255",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/vaporwaves.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/vaporwaves130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/vaporwaves64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/vaporwaves32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-vaporwaves",
+      "name": "SomaFM · Vaporwaves",
+      "country": "日本",
+      "countrycode": "jp",
+      "url_resolved": "https://ice1.somafm.com/vaporwaves-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 60
+    },
+    {
+      "id": "cliqhop",
+      "title": "cliqhop idm",
+      "description": "Blips'n'beeps backed mostly w/beats. Intelligent Dance Music.",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "electronic",
+      "image": "https://api.somafm.com/img/cliqhop120.png",
+      "largeimage": "https://api.somafm.com/logos/256/cliqhop256.png",
+      "xlimage": "https://api.somafm.com/logos/512/cliqhop512.png",
+      "listeners": "52",
+      "lastPlaying": "Populous - Maqam Saba",
+      "updated": "1491432171",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/cliqhop256.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/cliqhop130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/cliqhop64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/cliqhop32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-cliqhop",
+      "name": "SomaFM · cliqhop idm",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/cliqhop-256-mp3",
+      "bitrate": 256,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 52
+    },
+    {
+      "id": "dubstep",
+      "title": "Dub Step Beyond",
+      "description": "Dubstep, Dub and Deep Bass. May damage speakers at high volume.",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "electronic",
+      "image": "https://api.somafm.com/img/dubstep120.png",
+      "largeimage": "https://api.somafm.com/logos/256/dubstep256.png",
+      "xlimage": "https://api.somafm.com/logos/512/dubstep512.png",
+      "listeners": "45",
+      "lastPlaying": "Opiuo - Patchouli Dump Truck",
+      "updated": "1338924204",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/dubstep256.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/dubstep130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/dubstep64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/dubstep32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-dubstep",
+      "name": "SomaFM · Dub Step Beyond",
+      "country": "英国",
+      "countrycode": "gb",
+      "url_resolved": "https://ice1.somafm.com/dubstep-256-mp3",
+      "bitrate": 256,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 45
+    },
+    {
+      "id": "insound",
+      "title": "The In-Sound",
+      "description": "60s/70s Hipster Euro Pop where psychedelic melodies meets groovy vibes.",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "pop|oldies",
+      "image": "https://api.somafm.com/img/insound120.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/insound-256.jpg",
+      "xlimage": "https://api.somafm.com/logos/512/insound-512.jpg",
+      "listeners": "44",
+      "lastPlaying": "Francois De Roubaix - Pingouins Sur La Banquise",
+      "updated": "1695848545",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/insound256.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/insound130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/insound64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/insound32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-insound",
+      "name": "SomaFM · The In-Sound",
+      "country": "英国",
+      "countrycode": "gb",
+      "url_resolved": "https://ice1.somafm.com/insound-256-mp3",
+      "bitrate": 256,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 44
+    },
+    {
+      "id": "missioncontrol",
+      "title": "Mission Control",
+      "description": "Celebrating NASA and Space Explorers everywhere.",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "ambient|electronic",
+      "image": "https://api.somafm.com/img/missioncontrol120.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/missioncontrol256.png",
+      "xlimage": "https://api.somafm.com/logos/512/missioncontrol512.jpg",
+      "listeners": "41",
+      "lastPlaying": "S1gns Of L1fe - Sun Cycles",
+      "updated": "1342304342",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/missioncontrol.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/missioncontrol130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/missioncontrol64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/missioncontrol32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-missioncontrol",
+      "name": "SomaFM · Mission Control",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/missioncontrol-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 41
+    },
+    {
+      "id": "tikitime",
+      "title": "Tiki Time",
+      "description": "Classic Tiki music and Vintage island rhythms to sip cocktails by.",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "tiki|world",
+      "image": "https://api.somafm.com/img/tikitime120.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/tikitime256.jpg",
+      "xlimage": "https://api.somafm.com/logos/512/tikitime512.jpg",
+      "listeners": "40",
+      "lastPlaying": "All Star Hawaiian Band - Aloha Oe",
+      "updated": "1695349539",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/tikitime256.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/tikitime130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/tikitime64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/tikitime32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-tikitime",
+      "name": "SomaFM · Tiki Time",
+      "country": "斐济",
+      "countrycode": "fj",
+      "url_resolved": "https://ice1.somafm.com/tikitime-256-mp3",
+      "bitrate": 256,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 40
+    },
+    {
+      "id": "metal",
+      "title": "Metal Detector",
+      "description": "From black to doom, prog to sludge, thrash to post, stoner to crossover, punk to industrial.",
+      "dj": "Mark Luntzel",
+      "djmail": "mark@somafm.com",
+      "genre": "metal",
+      "image": "https://api.somafm.com/img/metal120.png",
+      "largeimage": "https://api.somafm.com/logos/256/metal256.png",
+      "xlimage": "https://api.somafm.com/logos/512/metal512.png",
+      "listeners": "39",
+      "lastPlaying": "Erbeet Azhak - 07 Erbeet Azhak",
+      "updated": "1691435184",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/metal.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/metal130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/metal64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/metal32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-metal",
+      "name": "SomaFM · Metal Detector",
+      "country": "挪威",
+      "countrycode": "no",
+      "url_resolved": "https://ice1.somafm.com/metal-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 39
+    },
+    {
+      "id": "covers",
+      "title": "Covers",
+      "description": "Just covers. Songs you know by artists you don't. We've got you covered.",
+      "dj": "",
+      "djmail": "",
+      "genre": "eclectic",
+      "image": "https://api.somafm.com/img/covers120.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/covers256.png",
+      "xlimage": "https://api.somafm.com/logos/512/covers512.png",
+      "listeners": "32",
+      "lastPlaying": "Somethingawful.Com - Stairway To Heaven",
+      "updated": "1299185814",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/covers.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/covers130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/covers64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/covers32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-covers",
+      "name": "SomaFM · Covers",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/covers-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 32
+    },
+    {
+      "id": "sf1033",
+      "title": "SF 10-33",
+      "description": "Ambient music mixed with the sounds of San Francisco public safety radio traffic.",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "ambient|news",
+      "image": "https://api.somafm.com/img/sf1033120.png",
+      "largeimage": "https://api.somafm.com/logos/256/sf1033256.png",
+      "xlimage": "https://api.somafm.com/logos/512/sf1033512.png",
+      "listeners": "31",
+      "lastPlaying": "Accou - Lunar module",
+      "updated": "1335919868",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/sf1033.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/sf1033130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/sf103364.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/sf103332.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-sf1033",
+      "name": "SomaFM · SF 10-33",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/sf1033-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 31
+    },
+    {
+      "id": "digitalis",
+      "title": "Digitalis",
+      "description": "Digitally affected analog rock to calm the agitated heart.",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "electronic|alternative",
+      "image": "https://api.somafm.com/img/digitalis120.png",
+      "largeimage": "https://api.somafm.com/logos/256/digitalis256.png",
+      "xlimage": "https://api.somafm.com/logos/512/digitalis512.png",
+      "listeners": "29",
+      "lastPlaying": "Mary in the Junkyard - Ghost",
+      "updated": "1317316730",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/digitalis256.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/digitalis130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/digitalis64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/digitalis32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-digitalis",
+      "name": "SomaFM · Digitalis",
+      "country": "德国",
+      "countrycode": "de",
+      "url_resolved": "https://ice1.somafm.com/digitalis-256-mp3",
+      "bitrate": 256,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 29
+    },
+    {
+      "id": "brfm",
+      "title": "Black Rock FM",
+      "description": "From the Black Rock Desert playa to the world, year round!",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "eclectic",
+      "image": "https://api.somafm.com/img/1023brc.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/brfm256.jpg",
+      "xlimage": "https://api.somafm.com/logos/512/brfm512.jpg",
+      "listeners": "27",
+      "lastPlaying": "A Small, Good Thing - Someplace South Of Here",
+      "updated": "1342301643",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/brfm.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/brfm130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/brfm64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/brfm32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-brfm",
+      "name": "SomaFM · Black Rock FM",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/brfm-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 27
+    },
+    {
+      "id": "live",
+      "title": "SomaFM Live",
+      "description": "Special Live Events and rebroadcasts of past live events",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "live|specials",
+      "image": "https://api.somafm.com/img/SomaFMDJSquare120.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/live256.png",
+      "xlimage": "https://api.somafm.com/logos/512/live512.jpg",
+      "listeners": "21",
+      "lastPlaying": "djdead - DEF CON 29 Thursday",
+      "updated": "1583028530",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/live.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/live130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/live64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/live32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-live",
+      "name": "SomaFM · SomaFM Live",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/live-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 21
+    },
+    {
+      "id": "groovesalad2",
+      "title": "Groove Salad 2",
+      "description": "A different mix of  nicely chilled ambient/downtempo beats and grooves.",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "ambient|electronic",
+      "image": "https://api.somafm.com/img/groovesalad120.png",
+      "largeimage": "https://api.somafm.com/logos/256/generic256.jpg",
+      "xlimage": "https://api.somafm.com/logos/512/generic512.jpg",
+      "listeners": "18",
+      "lastPlaying": "Nor Elle - Desert Storm",
+      "updated": "1317316730",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/groovesalad2256.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/groovesalad2130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/groovesalad264.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/groovesalad232.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-groovesalad2",
+      "name": "SomaFM · Groove Salad 2",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/groovesalad2-256-mp3",
+      "bitrate": 256,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 18
+    },
+    {
+      "id": "n5md",
+      "title": "n5MD Radio",
+      "description": "Emotional Experiments in Music: Ambient, modern composition, post-rock, & experimental electronic music",
+      "dj": "",
+      "djmail": "",
+      "genre": "specials",
+      "image": "https://api.somafm.com/img/n5md120.png",
+      "largeimage": "https://api.somafm.com/logos/256/n5md256.png",
+      "xlimage": "https://api.somafm.com/logos/512/n5md512.png",
+      "listeners": "17",
+      "lastPlaying": "To Destroy A City - Ilium",
+      "updated": "1605058529",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/n5md.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/n5md130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/n5md64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/n5md32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-n5md",
+      "name": "SomaFM · n5MD Radio",
+      "country": "瑞典",
+      "countrycode": "se",
+      "url_resolved": "https://ice1.somafm.com/n5md-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 17
+    },
+    {
+      "id": "specials",
+      "title": "SomaFM Specials",
+      "description": "Now featuring Afternoon Jazz, Wavepool, DubX, The Surf Report & More!",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "specials",
+      "image": "https://api.somafm.com/img/SomaFMDJSquare120.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/specials256.png",
+      "xlimage": "https://api.somafm.com/logos/512/specials512.png",
+      "listeners": "11",
+      "lastPlaying": "Insect Surfers - Polaris",
+      "updated": "1674947103",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/specials.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/specials130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/specials64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/specials32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-specials",
+      "name": "SomaFM · SomaFM Specials",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/specials-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 11
+    },
+    {
+      "id": "doomed",
+      "title": "Doomed",
+      "description": "Where every day is Halloween: Dark industrial/ambient music for tortured souls.",
+      "dj": "Lucretia",
+      "djmail": "lucretia@somafm.com",
+      "genre": "ambient|industrial",
+      "image": "https://api.somafm.com/img/doomed120.png",
+      "largeimage": "https://api.somafm.com/logos/256/doomed256.png",
+      "xlimage": "https://api.somafm.com/logos/512/doomed512.png",
+      "listeners": "9",
+      "lastPlaying": "Mentallo & The Fixer - Intro",
+      "updated": "1716678162",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/doomed256.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/doomed130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/doomed64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/doomed32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-doomed",
+      "name": "SomaFM · Doomed",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/doomed-256-mp3",
+      "bitrate": 256,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 9
+    },
+    {
+      "id": "scanner",
+      "title": "SF Police Scanner",
+      "description": "San Francisco Public Safety Scanner Feed",
+      "dj": "SomaFM",
+      "djmail": "dj@somafm.com",
+      "genre": "live|news",
+      "image": "https://api.somafm.com/img/sf1033120.png",
+      "largeimage": "https://api.somafm.com/logos/256/scanner256.png",
+      "xlimage": "https://api.somafm.com/logos/512/scanner512.png",
+      "listeners": "9",
+      "lastPlaying": "San Francisco Fire and Police - Live Scanner Feed",
+      "updated": "1674976259",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/scanner.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/scanner130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/scanner64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/scanner32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-scanner",
+      "name": "SomaFM · SF Police Scanner",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/scanner-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 9
+    },
+    {
+      "id": "chillits",
+      "title": "Chillits Radio",
+      "description": "Celebrating 25 years of music, chilling and camping",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "chill|live",
+      "image": "https://api.somafm.com/img/chillits120.png",
+      "largeimage": "https://api.somafm.com/logos/256/chillits256.png",
+      "xlimage": "https://api.somafm.com/logos/512/chillits512.png",
+      "listeners": "8",
+      "lastPlaying": "Tony Stumbaugh - Chillits 2005",
+      "updated": "1772560620",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/chillits256.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/chillits130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/chillits64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/chillits32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-chillits",
+      "name": "SomaFM · Chillits Radio",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/chillits-256-mp3",
+      "bitrate": 256,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 8
+    },
+    {
+      "id": "sfinsf",
+      "title": "SF in SF",
+      "description": "Author readings and discussions from the science fiction, fantasy, horror, and genre literary fields.",
+      "dj": "Rusty Hodge",
+      "djmail": "dj@somafm.com",
+      "genre": "spoken",
+      "image": "https://api.somafm.com/img3/sfinsf-120.jpg",
+      "largeimage": "https://api.somafm.com/logos/256/sfinsf256.jpg",
+      "xlimage": "https://api.somafm.com/logos/512/sfinsf512.jpg",
+      "listeners": "3",
+      "lastPlaying": "Karen Joy Fowler & Pat Murphy - SF in SF May 2025",
+      "updated": "1691721132",
+      "twitter": "",
+      "playlists": [
+        {
+          "url": "https://api.somafm.com/sfinsf.pls",
+          "format": "mp3",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/sfinsf130.pls",
+          "format": "aac",
+          "quality": "highest"
+        },
+        {
+          "url": "https://api.somafm.com/sfinsf64.pls",
+          "format": "aacp",
+          "quality": "high"
+        },
+        {
+          "url": "https://api.somafm.com/sfinsf32.pls",
+          "format": "aacp",
+          "quality": "low"
+        }
+      ],
+      "stationuuid": "somafm-sfinsf",
+      "name": "SomaFM · SF in SF",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://ice1.somafm.com/sfinsf-128-mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 3
+    },
+    {
+      "id": "rp-main",
+      "title": "Radio Paradise · Main Mix",
+      "description": "",
+      "dj": "",
+      "djmail": "",
+      "genre": "eclectic|rock",
+      "image": "",
+      "largeimage": "",
+      "xlimage": "",
+      "listeners": "50",
+      "lastPlaying": "",
+      "updated": "",
+      "twitter": "",
+      "playlists": [],
+      "stationuuid": "extra-rp-main",
+      "name": "Radio Paradise · Main Mix",
+      "country": "美国",
+      "countrycode": "us",
+      "url_resolved": "https://stream.radioparadise.com/mp3-128",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 50
+    },
+    {
+      "id": "meuh-fr",
+      "title": "Radio Meuh",
+      "description": "",
+      "dj": "",
+      "djmail": "",
+      "genre": "eclectic|france",
+      "image": "",
+      "largeimage": "",
+      "xlimage": "",
+      "listeners": "40",
+      "lastPlaying": "",
+      "updated": "",
+      "twitter": "",
+      "playlists": [],
+      "stationuuid": "extra-meuh-fr",
+      "name": "Radio Meuh",
+      "country": "法国",
+      "countrycode": "fr",
+      "url_resolved": "https://radiomeuh.ice.infomaniak.ch/radiomeuh-128.mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 40
+    },
+    {
+      "id": "dlf-de",
+      "title": "Deutschlandfunk",
+      "description": "",
+      "dj": "",
+      "djmail": "",
+      "genre": "news|culture",
+      "image": "",
+      "largeimage": "",
+      "xlimage": "",
+      "listeners": "45",
+      "lastPlaying": "",
+      "updated": "",
+      "twitter": "",
+      "playlists": [],
+      "stationuuid": "extra-dlf-de",
+      "name": "Deutschlandfunk",
+      "country": "德国",
+      "countrycode": "de",
+      "url_resolved": "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 45
+    },
+    {
+      "id": "abc-jazz-au",
+      "title": "ABC Jazz",
+      "description": "",
+      "dj": "",
+      "djmail": "",
+      "genre": "jazz|australia",
+      "image": "",
+      "largeimage": "",
+      "xlimage": "",
+      "listeners": "38",
+      "lastPlaying": "",
+      "updated": "",
+      "twitter": "",
+      "playlists": [],
+      "stationuuid": "extra-abc-jazz-au",
+      "name": "ABC Jazz",
+      "country": "澳大利亚",
+      "countrycode": "au",
+      "url_resolved": "https://live-radio01.mediahubaustralia.com/JAZW/mp3/",
+      "bitrate": 128,
+      "codec": "MP3",
+      "hls": 0,
+      "popularity": 38
+    },
+    {
+      "id": "cbc-music-ca",
+      "title": "CBC Music Eastern",
+      "description": "",
+      "dj": "",
+      "djmail": "",
+      "genre": "public|canada",
+      "image": "",
+      "largeimage": "",
+      "xlimage": "",
+      "listeners": "42",
+      "lastPlaying": "",
+      "updated": "",
+      "twitter": "",
+      "playlists": [],
+      "stationuuid": "extra-cbc-music-ca",
+      "name": "CBC Music Eastern",
+      "country": "加拿大",
+      "countrycode": "ca",
+      "url_resolved": "https://cbcliveradio-lh.akamaihd.net/i/CBCEAST_1@978917/master.m3u8",
+      "bitrate": 0,
+      "codec": "AAC",
+      "hls": 1,
+      "popularity": 42
+    },
+    {
+      "id": "rthk-radio1",
+      "title": "香港电台 · 第一台",
+      "description": "RTHK Radio 1",
+      "dj": "",
+      "djmail": "",
+      "genre": "news|hongkong",
+      "image": "",
+      "largeimage": "",
+      "xlimage": "",
+      "listeners": "64",
+      "lastPlaying": "",
+      "updated": "",
+      "twitter": "",
+      "playlists": [],
+      "stationuuid": "extra-rthk-radio1",
+      "name": "香港电台 · 第一台",
+      "country": "香港",
+      "countrycode": "hk",
+      "url_resolved": "https://rthkaudio1-lh.akamaihd.net/i/radio1_1@355864/master.m3u8",
+      "bitrate": 0,
+      "codec": "AAC",
+      "hls": 1,
+      "popularity": 64
+    },
+    {
+      "id": "rthk-radio2",
+      "title": "香港电台 · 第二台",
+      "description": "RTHK Radio 2",
+      "dj": "",
+      "djmail": "",
+      "genre": "info|hongkong",
+      "image": "",
+      "largeimage": "",
+      "xlimage": "",
+      "listeners": "63",
+      "lastPlaying": "",
+      "updated": "",
+      "twitter": "",
+      "playlists": [],
+      "stationuuid": "extra-rthk-radio2",
+      "name": "香港电台 · 第二台",
+      "country": "香港",
+      "countrycode": "hk",
+      "url_resolved": "https://rthkaudio2-lh.akamaihd.net/i/radio2_1@355865/master.m3u8",
+      "bitrate": 0,
+      "codec": "AAC",
+      "hls": 1,
+      "popularity": 63
+    },
+    {
+      "id": "rthk-radio3",
+      "title": "香港电台 · 第三台（英语）",
+      "description": "RTHK Radio 3",
+      "dj": "",
+      "djmail": "",
+      "genre": "english|hongkong",
+      "image": "",
+      "largeimage": "",
+      "xlimage": "",
+      "listeners": "62",
+      "lastPlaying": "",
+      "updated": "",
+      "twitter": "",
+      "playlists": [],
+      "stationuuid": "extra-rthk-radio3",
+      "name": "香港电台 · 第三台（英语）",
+      "country": "香港",
+      "countrycode": "hk",
+      "url_resolved": "https://rthkaudio3-lh.akamaihd.net/i/radio3_1@355866/master.m3u8",
+      "bitrate": 0,
+      "codec": "AAC",
+      "hls": 1,
+      "popularity": 62
+    },
+    {
+      "id": "rthk-radio4",
+      "title": "香港电台 · 第四台（古典）",
+      "description": "RTHK Radio 4",
+      "dj": "",
+      "djmail": "",
+      "genre": "classical|hongkong",
+      "image": "",
+      "largeimage": "",
+      "xlimage": "",
+      "listeners": "60",
+      "lastPlaying": "",
+      "updated": "",
+      "twitter": "",
+      "playlists": [],
+      "stationuuid": "extra-rthk-radio4",
+      "name": "香港电台 · 第四台（古典）",
+      "country": "香港",
+      "countrycode": "hk",
+      "url_resolved": "https://rthkaudio4-lh.akamaihd.net/i/radio4_1@355867/master.m3u8",
+      "bitrate": 0,
+      "codec": "AAC",
+      "hls": 1,
+      "popularity": 60
+    },
+    {
+      "id": "rthk-putonghua",
+      "title": "香港电台 · 普通话频道",
+      "description": "RTHK Putonghua",
+      "dj": "",
+      "djmail": "",
+      "genre": "mandarin|hongkong",
+      "image": "",
+      "largeimage": "",
+      "xlimage": "",
+      "listeners": "61",
+      "lastPlaying": "",
+      "updated": "",
+      "twitter": "",
+      "playlists": [],
+      "stationuuid": "extra-rthk-putonghua",
+      "name": "香港电台 · 普通话频道",
+      "country": "香港",
+      "countrycode": "hk",
+      "url_resolved": "https://rthkaudio6-lh.akamaihd.net/i/radiopth_1@355869/master.m3u8",
+      "bitrate": 0,
+      "codec": "AAC",
+      "hls": 1,
+      "popularity": 61
+    },
+    {
+      "id": "cnr-zgzs",
+      "title": "中央人民广播电台 · 中国之声",
+      "description": "",
+      "dj": "",
+      "djmail": "",
+      "genre": "news|china",
+      "image": "",
+      "largeimage": "",
+      "xlimage": "",
+      "listeners": "66",
+      "lastPlaying": "",
+      "updated": "",
+      "twitter": "",
+      "playlists": [],
+      "stationuuid": "extra-cnr-zgzs",
+      "name": "中央人民广播电台 · 中国之声",
+      "country": "中国",
+      "countrycode": "cn",
+      "url_resolved": "https://ngcdn001.cnr.cn/live/zgzs/index.m3u8",
+      "bitrate": 0,
+      "codec": "AAC",
+      "hls": 1,
+      "popularity": 66
+    },
+    {
+      "id": "cnr-jjzs",
+      "title": "中央人民广播电台 · 经济之声",
+      "description": "",
+      "dj": "",
+      "djmail": "",
+      "genre": "business|china",
+      "image": "",
+      "largeimage": "",
+      "xlimage": "",
+      "listeners": "62",
+      "lastPlaying": "",
+      "updated": "",
+      "twitter": "",
+      "playlists": [],
+      "stationuuid": "extra-cnr-jjzs",
+      "name": "中央人民广播电台 · 经济之声",
+      "country": "中国",
+      "countrycode": "cn",
+      "url_resolved": "https://ngcdn002.cnr.cn/live/jjzs/index.m3u8",
+      "bitrate": 0,
+      "codec": "AAC",
+      "hls": 1,
+      "popularity": 62
+    },
+    {
+      "id": "cnr-yyzs",
+      "title": "中央人民广播电台 · 音乐之声",
+      "description": "",
+      "dj": "",
+      "djmail": "",
+      "genre": "music|china",
+      "image": "",
+      "largeimage": "",
+      "xlimage": "",
+      "listeners": "61",
+      "lastPlaying": "",
+      "updated": "",
+      "twitter": "",
+      "playlists": [],
+      "stationuuid": "extra-cnr-yyzs",
+      "name": "中央人民广播电台 · 音乐之声",
+      "country": "中国",
+      "countrycode": "cn",
+      "url_resolved": "https://ngcdn003.cnr.cn/live/yyzs/index.m3u8",
+      "bitrate": 0,
+      "codec": "AAC",
+      "hls": 1,
+      "popularity": 61
+    },
+    {
+      "id": "cnr-wyzs",
+      "title": "中央人民广播电台 · 文艺之声",
+      "description": "",
+      "dj": "",
+      "djmail": "",
+      "genre": "arts|china",
+      "image": "",
+      "largeimage": "",
+      "xlimage": "",
+      "listeners": "58",
+      "lastPlaying": "",
+      "updated": "",
+      "twitter": "",
+      "playlists": [],
+      "stationuuid": "extra-cnr-wyzs",
+      "name": "中央人民广播电台 · 文艺之声",
+      "country": "中国",
+      "countrycode": "cn",
+      "url_resolved": "https://ngcdn010.cnr.cn/live/wyzs/index.m3u8",
+      "bitrate": 0,
+      "codec": "AAC",
+      "hls": 1,
+      "popularity": 58
+    }
+  ]
+}
